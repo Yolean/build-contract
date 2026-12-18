@@ -2,7 +2,7 @@ FROM --platform=$TARGETPLATFORM docker:29.9.3-cli@sha256:4d742ab934c2149b628bf26
   as docker
 
 # Provides nodejs, npm, pnpm, git and curl, and is already pulled by the cicd pods that run build-contract
-FROM --platform=$TARGETPLATFORM ghcr.io/yolean/builder-base:092e54bdc2ee88d14efbec16c85613e353ebbd7c@sha256:1747e8e6f245d440b2c1ecd785c1e138c8582466ce1b6cd0d60b46fbbb695714
+FROM --platform=$TARGETPLATFORM ghcr.io/yolean/builder-base:04799f3df209ae671180b42973724660633405b8@sha256:17ac98994d50ef6c1a48776de0550f851ee3dd7ccc2ba2ee03a0269c5a13ea8e
 
 USER root
 
